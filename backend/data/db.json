@@ -1,0 +1,272 @@
+{
+  "users": [
+    {
+      "_id": "user_admin_demo",
+      "name": "Varshik Pal (Lead Organizer)",
+      "email": "admin@eventpulse.io",
+      "password": "password123",
+      "role": "Admin",
+      "status": "Approved",
+      "createdAt": "2026-08-01T09:00:00.000Z"
+    },
+    {
+      "_id": "user_speaker_dr_sharma",
+      "name": "Dr. Priya Sharma",
+      "email": "priya.sharma@aimlresearch.org",
+      "password": "password123",
+      "role": "Speaker",
+      "status": "Approved",
+      "profile": {
+        "designation": "Principal AI Scientist & Research Fellow",
+        "company": "Neural Compute Labs",
+        "bio": "Leading researcher in generative foundation models, agentic workflows, and real-time inference optimization.",
+        "expertise": [
+          "Generative AI",
+          "LLM Architecture",
+          "Inference Optimization",
+          "Python"
+        ],
+        "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80"
+      },
+      "createdAt": "2026-08-02T10:00:00.000Z"
+    },
+    {
+      "_id": "user_speaker_marcus_vance",
+      "name": "Marcus Vance",
+      "email": "marcus@cloudarchitects.net",
+      "password": "password123",
+      "role": "Speaker",
+      "status": "Approved",
+      "profile": {
+        "designation": "VP of Cloud Infrastructure",
+        "company": "SkyScale Systems",
+        "bio": "Over 14 years architecting resilient multi-cloud Kubernetes pipelines and microservices for Fortune 500 platforms.",
+        "expertise": [
+          "Cloud Native",
+          "Kubernetes",
+          "DevOps",
+          "Distributed Systems"
+        ],
+        "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80"
+      },
+      "createdAt": "2026-08-03T11:00:00.000Z"
+    },
+    {
+      "_id": "user_speaker_ananya_roy",
+      "name": "Ananya Roy",
+      "email": "ananya.roy@cyberdefense.io",
+      "password": "password123",
+      "role": "Speaker",
+      "status": "Approved",
+      "profile": {
+        "designation": "Chief Security Officer",
+        "company": "SentinelGuard Tech",
+        "bio": "Specialist in Zero Trust architectures, AI threat modeling, and modern cryptographic defenses.",
+        "expertise": [
+          "Cybersecurity",
+          "Zero Trust",
+          "Cloud Security",
+          "Threat Intelligence"
+        ],
+        "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop&q=80"
+      },
+      "createdAt": "2026-08-04T12:00:00.000Z"
+    },
+    {
+      "_id": "user_attendee_demo",
+      "name": "Aarav Patel",
+      "email": "attendee@eventpulse.io",
+      "password": "password123",
+      "role": "Attendee",
+      "status": "Approved",
+      "profile": {
+        "designation": "Senior Software Engineer",
+        "company": "Vanguard Systems",
+        "phone": "+91 98765 43210",
+        "interests": [
+          "Artificial Intelligence",
+          "Cloud Architecture",
+          "Cybersecurity"
+        ]
+      },
+      "createdAt": "2026-08-05T13:00:00.000Z"
+    }
+  ],
+  "events": [
+    {
+      "_id": "event_ai_summit_2026",
+      "title": "Global Tech & AI Innovation Summit 2026",
+      "description": "The flagship conference uniting global engineers, researchers, and product architects to explore LLM breakthroughs, autonomous multi-agent systems, and scalable cloud architectures.",
+      "venue": "Main Grand Convention Centre, Hall Alpha, Bangalore",
+      "date": "2026-09-15",
+      "time": "09:00 AM - 05:30 PM",
+      "category": "Artificial Intelligence",
+      "capacity": 800,
+      "banner": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&auto=format&fit=crop&q=80",
+      "createdBy": "user_admin_demo",
+      "status": "Published",
+      "createdAt": "2026-08-05T14:00:00.000Z"
+    },
+    {
+      "_id": "event_cloud_devops_2026",
+      "title": "CloudNative & Microservices World Congress",
+      "description": "An intensive, hands-on summit covering production Kubernetes clusters, service meshes, eBPF telemetry, and high-velocity continuous delivery.",
+      "venue": "TechPark Innovation Auditorium, Track B, Hyderabad",
+      "date": "2026-09-22",
+      "time": "10:00 AM - 04:00 PM",
+      "category": "Cloud",
+      "capacity": 500,
+      "banner": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=1200&auto=format&fit=crop&q=80",
+      "createdBy": "user_admin_demo",
+      "status": "Published",
+      "createdAt": "2026-08-06T15:00:00.000Z"
+    },
+    {
+      "_id": "event_cyber_defense_2026",
+      "title": "NextGen CyberDefense & Zero Trust Expo",
+      "description": "Strategic cybersecurity summit exploring automated incident response, API protection, biometric cryptosystems, and modern enterprise defense.",
+      "venue": "CyberHub Expo Hall 3, Gurugram",
+      "date": "2026-10-05",
+      "time": "09:30 AM - 05:00 PM",
+      "category": "Security",
+      "capacity": 450,
+      "banner": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&auto=format&fit=crop&q=80",
+      "createdBy": "user_admin_demo",
+      "status": "Published",
+      "createdAt": "2026-08-07T16:00:00.000Z"
+    }
+  ],
+  "sessions": [
+    {
+      "_id": "session_keynote_ai_agents",
+      "eventId": "event_ai_summit_2026",
+      "title": "Architecting Resilient Multi-Agent Autonomous Workflows",
+      "description": "Deep dive into grounding techniques, structured function calling, and asynchronous multi-model agents in high-throughput enterprise environments.",
+      "speakerId": "user_speaker_dr_sharma",
+      "date": "2026-09-15",
+      "startTime": "09:30 AM",
+      "endTime": "11:00 AM",
+      "room": "Main Auditorium Alpha",
+      "capacity": 600,
+      "resources": [
+        {
+          "title": "Keynote Slides Deck (PDF)",
+          "url": "https://example.com/slides/multi-agents.pdf"
+        },
+        {
+          "title": "GitHub Sample Code & Benchmarks",
+          "url": "https://github.com/example/agent-benchmarks"
+        }
+      ],
+      "createdAt": "2026-08-08T10:00:00.000Z"
+    },
+    {
+      "_id": "session_k8s_scale",
+      "eventId": "event_cloud_devops_2026",
+      "title": "Scaling Cloud Microservices to 10M Concurrent Requests",
+      "description": "Architectural blueprints for zero-downtime rolling upgrades, intelligent autoscaling algorithms, and distributed tracing with OpenTelemetry.",
+      "speakerId": "user_speaker_marcus_vance",
+      "date": "2026-09-22",
+      "startTime": "10:30 AM",
+      "endTime": "12:00 PM",
+      "room": "Cloud Hall B",
+      "capacity": 400,
+      "resources": [
+        {
+          "title": "Helm Charts & Terraform Manifests",
+          "url": "https://github.com/example/k8s-scale"
+        }
+      ],
+      "createdAt": "2026-08-08T11:00:00.000Z"
+    },
+    {
+      "_id": "session_zero_trust_defense",
+      "eventId": "event_cyber_defense_2026",
+      "title": "Zero Trust Security in the Era of AI-Driven Exploits",
+      "description": "Practical security controls, mutual TLS, continuous token validation, and defensive perimeter automation.",
+      "speakerId": "user_speaker_ananya_roy",
+      "date": "2026-10-05",
+      "startTime": "10:00 AM",
+      "endTime": "11:30 AM",
+      "room": "Security Stage 1",
+      "capacity": 350,
+      "resources": [
+        {
+          "title": "Zero Trust Blueprint Matrix",
+          "url": "https://example.com/defense/matrix.pdf"
+        }
+      ],
+      "createdAt": "2026-08-08T12:00:00.000Z"
+    }
+  ],
+  "registrations": [
+    {
+      "_id": "reg_demo_001",
+      "eventId": "event_ai_summit_2026",
+      "attendeeId": "user_attendee_demo",
+      "status": "Approved",
+      "qrCode": "EVENTPULSE:PASS:reg_demo_001:event_ai_summit_2026:user_attendee_demo",
+      "registeredAt": "2026-08-10T14:00:00.000Z",
+      "createdAt": "2026-08-10T14:00:00.000Z"
+    },
+    {
+      "_id": "reg_demo_002",
+      "eventId": "event_cloud_devops_2026",
+      "attendeeId": "user_attendee_demo",
+      "status": "Approved",
+      "qrCode": "EVENTPULSE:PASS:reg_demo_002:event_cloud_devops_2026:user_attendee_demo",
+      "registeredAt": "2026-08-11T15:00:00.000Z",
+      "createdAt": "2026-08-11T15:00:00.000Z"
+    }
+  ],
+  "attendance": [
+    {
+      "_id": "att_demo_001",
+      "eventId": "event_ai_summit_2026",
+      "sessionId": "session_keynote_ai_agents",
+      "attendeeId": "user_attendee_demo",
+      "type": "EventGate",
+      "checkedInAt": "2026-09-15T09:05:00.000Z"
+    }
+  ],
+  "feedbacks": [
+    {
+      "_id": "fb_demo_001",
+      "eventId": "event_ai_summit_2026",
+      "sessionId": "session_keynote_ai_agents",
+      "attendeeId": "user_attendee_demo",
+      "rating": 5,
+      "comment": "Superb keynote by Dr. Sharma! The live demonstration of multi-agent orchestration was exceptionally clear and practical.",
+      "createdAt": "2026-09-15T12:00:00.000Z"
+    },
+    {
+      "_id": "fb_demo_002",
+      "eventId": "event_ai_summit_2026",
+      "sessionId": null,
+      "attendeeId": "user_attendee_demo",
+      "rating": 4,
+      "comment": "Great conference overall! The Wi-Fi in the back rows of Hall Alpha was a bit slow during code lab exercises, but the sessions were top notch.",
+      "createdAt": "2026-09-15T16:30:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "_id": "notif_demo_001",
+      "recipientId": "user_attendee_demo",
+      "type": "registration_confirmed",
+      "message": "Your registration pass for Global Tech & AI Innovation Summit 2026 has been approved! Your QR pass is ready in your dashboard.",
+      "read": false,
+      "createdAt": "2026-08-10T14:05:00.000Z"
+    },
+    {
+      "_id": "notif_demo_002",
+      "recipientId": "user_attendee_demo",
+      "type": "checkin_confirmed",
+      "message": "Check-in verified at Entrance Gate Alpha. Welcome to Global Tech & AI Innovation Summit 2026!",
+      "read": true,
+      "createdAt": "2026-09-15T09:05:30.000Z"
+    }
+  ],
+  "aiInsights": [],
+  "lastSaved": "2026-08-31T08:25:01.779Z"
+}
